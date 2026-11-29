@@ -1,2 +1,2 @@
 # Stacja-pomiarowa
-Definite rocket-calculator.
+Mierz i rządź.
